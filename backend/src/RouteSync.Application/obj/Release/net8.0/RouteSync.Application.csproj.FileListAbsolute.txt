@@ -1,0 +1,15 @@
+D:\RouteSync---E-Commerce-Logistics-Optimizer\backend\src\RouteSync.Application\bin\Release\net8.0\RouteSync.Application.deps.json
+D:\RouteSync---E-Commerce-Logistics-Optimizer\backend\src\RouteSync.Application\bin\Release\net8.0\RouteSync.Application.dll
+D:\RouteSync---E-Commerce-Logistics-Optimizer\backend\src\RouteSync.Application\bin\Release\net8.0\RouteSync.Application.pdb
+D:\RouteSync---E-Commerce-Logistics-Optimizer\backend\src\RouteSync.Application\bin\Release\net8.0\RouteSync.Domain.dll
+D:\RouteSync---E-Commerce-Logistics-Optimizer\backend\src\RouteSync.Application\bin\Release\net8.0\RouteSync.Domain.pdb
+D:\RouteSync---E-Commerce-Logistics-Optimizer\backend\src\RouteSync.Application\obj\Release\net8.0\RouteSync.Application.csproj.AssemblyReference.cache
+D:\RouteSync---E-Commerce-Logistics-Optimizer\backend\src\RouteSync.Application\obj\Release\net8.0\RouteSync.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\RouteSync---E-Commerce-Logistics-Optimizer\backend\src\RouteSync.Application\obj\Release\net8.0\RouteSync.Application.AssemblyInfoInputs.cache
+D:\RouteSync---E-Commerce-Logistics-Optimizer\backend\src\RouteSync.Application\obj\Release\net8.0\RouteSync.Application.AssemblyInfo.cs
+D:\RouteSync---E-Commerce-Logistics-Optimizer\backend\src\RouteSync.Application\obj\Release\net8.0\RouteSync.Application.csproj.CoreCompileInputs.cache
+D:\RouteSync---E-Commerce-Logistics-Optimizer\backend\src\RouteSync.Application\obj\Release\net8.0\RouteSyn.1C5AA24E.Up2Date
+D:\RouteSync---E-Commerce-Logistics-Optimizer\backend\src\RouteSync.Application\obj\Release\net8.0\RouteSync.Application.dll
+D:\RouteSync---E-Commerce-Logistics-Optimizer\backend\src\RouteSync.Application\obj\Release\net8.0\refint\RouteSync.Application.dll
+D:\RouteSync---E-Commerce-Logistics-Optimizer\backend\src\RouteSync.Application\obj\Release\net8.0\RouteSync.Application.pdb
+D:\RouteSync---E-Commerce-Logistics-Optimizer\backend\src\RouteSync.Application\obj\Release\net8.0\ref\RouteSync.Application.dll

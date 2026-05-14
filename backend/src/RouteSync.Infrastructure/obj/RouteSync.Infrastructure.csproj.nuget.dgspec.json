@@ -1,0 +1,226 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\RouteSync---E-Commerce-Logistics-Optimizer\\backend\\src\\RouteSync.Infrastructure\\RouteSync.Infrastructure.csproj": {}
+  },
+  "projects": {
+    "D:\\RouteSync---E-Commerce-Logistics-Optimizer\\backend\\src\\RouteSync.Application\\RouteSync.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\RouteSync---E-Commerce-Logistics-Optimizer\\backend\\src\\RouteSync.Application\\RouteSync.Application.csproj",
+        "projectName": "RouteSync.Application",
+        "projectPath": "D:\\RouteSync---E-Commerce-Logistics-Optimizer\\backend\\src\\RouteSync.Application\\RouteSync.Application.csproj",
+        "packagesPath": "C:\\Users\\emkob\\.nuget\\packages\\",
+        "outputPath": "D:\\RouteSync---E-Commerce-Logistics-Optimizer\\backend\\src\\RouteSync.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\emkob\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\RouteSync---E-Commerce-Logistics-Optimizer\\backend\\src\\RouteSync.Domain\\RouteSync.Domain.csproj": {
+                "projectPath": "D:\\RouteSync---E-Commerce-Logistics-Optimizer\\backend\\src\\RouteSync.Domain\\RouteSync.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\RouteSync---E-Commerce-Logistics-Optimizer\\backend\\src\\RouteSync.Domain\\RouteSync.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\RouteSync---E-Commerce-Logistics-Optimizer\\backend\\src\\RouteSync.Domain\\RouteSync.Domain.csproj",
+        "projectName": "RouteSync.Domain",
+        "projectPath": "D:\\RouteSync---E-Commerce-Logistics-Optimizer\\backend\\src\\RouteSync.Domain\\RouteSync.Domain.csproj",
+        "packagesPath": "C:\\Users\\emkob\\.nuget\\packages\\",
+        "outputPath": "D:\\RouteSync---E-Commerce-Logistics-Optimizer\\backend\\src\\RouteSync.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\emkob\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\RouteSync---E-Commerce-Logistics-Optimizer\\backend\\src\\RouteSync.Infrastructure\\RouteSync.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\RouteSync---E-Commerce-Logistics-Optimizer\\backend\\src\\RouteSync.Infrastructure\\RouteSync.Infrastructure.csproj",
+        "projectName": "RouteSync.Infrastructure",
+        "projectPath": "D:\\RouteSync---E-Commerce-Logistics-Optimizer\\backend\\src\\RouteSync.Infrastructure\\RouteSync.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\emkob\\.nuget\\packages\\",
+        "outputPath": "D:\\RouteSync---E-Commerce-Logistics-Optimizer\\backend\\src\\RouteSync.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\emkob\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\RouteSync---E-Commerce-Logistics-Optimizer\\backend\\src\\RouteSync.Application\\RouteSync.Application.csproj": {
+                "projectPath": "D:\\RouteSync---E-Commerce-Logistics-Optimizer\\backend\\src\\RouteSync.Application\\RouteSync.Application.csproj"
+              },
+              "D:\\RouteSync---E-Commerce-Logistics-Optimizer\\backend\\src\\RouteSync.Domain\\RouteSync.Domain.csproj": {
+                "projectPath": "D:\\RouteSync---E-Commerce-Logistics-Optimizer\\backend\\src\\RouteSync.Domain\\RouteSync.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

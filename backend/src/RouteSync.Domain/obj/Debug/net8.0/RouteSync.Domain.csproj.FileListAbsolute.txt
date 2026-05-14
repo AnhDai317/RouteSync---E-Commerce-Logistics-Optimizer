@@ -1,0 +1,11 @@
+D:\RouteSync---E-Commerce-Logistics-Optimizer\backend\src\RouteSync.Domain\bin\Debug\net8.0\RouteSync.Domain.deps.json
+D:\RouteSync---E-Commerce-Logistics-Optimizer\backend\src\RouteSync.Domain\bin\Debug\net8.0\RouteSync.Domain.dll
+D:\RouteSync---E-Commerce-Logistics-Optimizer\backend\src\RouteSync.Domain\bin\Debug\net8.0\RouteSync.Domain.pdb
+D:\RouteSync---E-Commerce-Logistics-Optimizer\backend\src\RouteSync.Domain\obj\Debug\net8.0\RouteSync.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\RouteSync---E-Commerce-Logistics-Optimizer\backend\src\RouteSync.Domain\obj\Debug\net8.0\RouteSync.Domain.AssemblyInfoInputs.cache
+D:\RouteSync---E-Commerce-Logistics-Optimizer\backend\src\RouteSync.Domain\obj\Debug\net8.0\RouteSync.Domain.AssemblyInfo.cs
+D:\RouteSync---E-Commerce-Logistics-Optimizer\backend\src\RouteSync.Domain\obj\Debug\net8.0\RouteSync.Domain.csproj.CoreCompileInputs.cache
+D:\RouteSync---E-Commerce-Logistics-Optimizer\backend\src\RouteSync.Domain\obj\Debug\net8.0\RouteSync.Domain.dll
+D:\RouteSync---E-Commerce-Logistics-Optimizer\backend\src\RouteSync.Domain\obj\Debug\net8.0\refint\RouteSync.Domain.dll
+D:\RouteSync---E-Commerce-Logistics-Optimizer\backend\src\RouteSync.Domain\obj\Debug\net8.0\RouteSync.Domain.pdb
+D:\RouteSync---E-Commerce-Logistics-Optimizer\backend\src\RouteSync.Domain\obj\Debug\net8.0\ref\RouteSync.Domain.dll
